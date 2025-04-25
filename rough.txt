@@ -1,0 +1,30 @@
+<?php
+// payment_gateway.php
+session_start();
+$email = $_SESSION['email'];
+$amount = $_SESSION['amount'];
+?>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Payment Gateway</title>
+</head>
+<body>
+    <h2>Pay Online</h2>
+    <form action="razorpay_payment.php" method="POST">
+        <input type="hidden" name="email" value="<?php echo $email; ?>">
+        <input type="hidden" name="amount" value="<?php echo $amount; ?>">
+        <script
+            src="https://checkout.razorpay.com/v1/checkout.js"
+            data-key="your_razorpay_key"
+            data-amount="<?php echo $amount * 100; ?>"
+            data-currency="INR"
+            data-name="Institute Name"
+            data-description="Admission Fee"
+            data-prefill.name="<?php echo $email; ?>"
+            data-theme.color="#F37254">
+        </script>
+        <button type="submit">Pay Now</button>
+    </form>
+</body>
+</html>

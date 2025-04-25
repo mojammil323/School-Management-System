@@ -1,0 +1,33 @@
+.card-theme{
+    background-color: rgb(156, 15, 102)!important;
+    color: white!important;
+    height: 100px!important;
+    box-shadow: 10px 10px 7px rgb(11, 10, 10);
+}
+.card-theme1{
+    background-color: rgb(13, 23, 211)!important;
+    color: white!important;
+    height: 100px!important;
+    box-shadow: 10px 10px 7px rgb(11, 10, 10);
+
+
+}
+.card-theme2{
+    background-color: rgb(3, 47, 29)!important;
+    color: white!important;
+    height: 100px!important;
+    box-shadow: 10px 10px 7px rgb(11, 10, 10);
+
+
+}
+.card-theme3{
+    background-color: rgb(191, 198, 65)!important;
+    color: white!important;
+    height: 100px!important;
+    box-shadow: 10px 10px 7px rgb(11, 10, 10);
+
+}
+.admin{
+    background-color: rgb(25, 61, 101)!important;
+}
+
